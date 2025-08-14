@@ -21,8 +21,8 @@ export default function About() {
           </p>
         </div>
         <div className="md:w-1/2">
-          <Image
-            src="/placeholder.svg"
+<Image
+            src="https://picsum.photos/seed/team/500/300"
             alt="Our team"
             width={500}
             height={300}
@@ -47,8 +47,8 @@ export default function About() {
           </p>
         </div>
         <div className="md:w-1/2">
-          <Image
-            src="/placeholder.svg"
+<Image
+            src="https://picsum.photos/seed/mission/500/300"
             alt="Our mission"
             width={500}
             height={300}

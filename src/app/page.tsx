@@ -4,7 +4,7 @@ import ParallaxComponent from '@/components/Parallax';
 
 export default function Home() {
   return (
-    <Canvas>
+<Canvas style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%" }}>
       <ParallaxComponent />
     </Canvas>
   );
